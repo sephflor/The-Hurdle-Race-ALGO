@@ -1,1 +1,1 @@
-# The-Hurdle-Race-ALGO
+# The-Hurdle-Race-ALGO.The function finds the tallest hurdle and calculates how much the player’s jump k falls short. If the jump is already sufficient, it returns 0; otherwise, it returns the extra doses of magic potion needed.
